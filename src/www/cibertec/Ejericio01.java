@@ -78,7 +78,7 @@ public class Ejericio01 {
 		btnNewButton.setBounds(330, 10, 96, 20);
 		frmMochilsByCarlos.getContentPane().add(btnNewButton);
 		
-		btnNewButton_1 = new JButton("Borrar");
+		btnNewButton_1 = new JButton("Limpiar");
 		btnNewButton_1.setBounds(330, 32, 96, 20);
 		frmMochilsByCarlos.getContentPane().add(btnNewButton_1);
 		
