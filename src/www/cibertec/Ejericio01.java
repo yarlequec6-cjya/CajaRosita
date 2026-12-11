@@ -48,7 +48,8 @@ public class Ejericio01 {
 
 	/**
 	 * Initialize the contents of the frame.
-	 */
+	 */ w Jtextfiel();
+
 	private void initialize() {
 		frmMochilsByCarlos = new JFrame();
 		frmMochilsByCarlos.setTitle("Mochila by Carlos Yarleque");
